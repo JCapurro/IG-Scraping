@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Debug IG_Reel_Scraper (profiles.xlsx)",
+        "type": "python",
+        "request": "launch",
+        "program": "${workspaceFolder}/IG_Reel_Scraper.py",
+        "cwd": "${workspaceFolder}",
+        "console": "integratedTerminal",
+        "justMyCode": true,
+        "args": [
+          "--profiles-xlsx", "${workspaceFolder}/profiles.xlsx",
+          "--profiles-col", "profile_url",
+          "--sessionid", "633598290%3APRPmaKAV7DZmDs%3A5%3AAYftg8abGcd9ZD0WN0wCUxnRJbWZY1GuZ1CwJu_VKQ",
+          "--max-reels", "10"
+        ]
+      }
+    ]
+  }
